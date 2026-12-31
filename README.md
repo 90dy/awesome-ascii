@@ -61,6 +61,8 @@ PRs are welcome !
 * [Readme Portrait](https://kimjusnu.github.io/readme_portrait/) - Readme Portrait turns a photo or your GitHub avatar into an animated colour ASCII portrait SVG for a profile README, entirely in your browser ([source](https://github.com/kimjusnu/readme_portrait))
 * [ASCII Images](https://ascii-images.com/image-to-ascii) - Free, no-account browser tool for converting images into character artwork.
 
+* [Image to ASCII](https://imagetoascii.art/) - Convert images locally in the browser, tune character sets and dithering, and export text, Markdown, PNG, SVG, HTML, or ANSI without an account.
+
 ## Libraries 📚
 
 *Make your code great again.*
