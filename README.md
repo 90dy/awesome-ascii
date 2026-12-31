@@ -63,6 +63,8 @@ PRs are welcome !
 
 * [Image to ASCII](https://imagetoascii.art/) - Convert images locally in the browser, tune character sets and dithering, and export text, Markdown, PNG, SVG, HTML, or ANSI without an account.
 
+* [ToolKnit ASCII Text Banner](https://toolknit.com/tools/ascii-banner.html) - Browser-based FIGlet banner generator with font selection, width controls and TXT export.
+
 ## Libraries 📚
 
 *Make your code great again.*
