@@ -40,6 +40,7 @@ PRs are welcome !
 * [Nooodls-Vitetris](https://github.com/vicgeralds/vitetris) - Vitetris but better
 * [Asciicker](https://asciicker.com/x13) - Asciicker is an online 3D game demo rendering to ASCII text
 * [TextModeDoom](https://doomwiki.org/wiki/Text_Mode_Doom) - Doom rendered in your terminal
+* [Flap](https://jkartik.in/projects/flap/) - Flap is a Flappy Bird-style game played over SSH (`ssh flap.jkartik.in`), with a plain ASCII mode
 
 ## Softwares 💻
 
